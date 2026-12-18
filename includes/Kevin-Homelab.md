@@ -1,12 +1,15 @@
 # Building a homelab
-Updated 27-Sep-2026
+Updated 16-Dec-2026
 
-In a homelab you can have a starter place where you can learn some things, and if you re-purpose it later, it makes a good media center or home automaiton computer, or even a light web surfing machine mabe for the kids in the family room
+
+In a homelab you can have a starter place where you can learn some things, and re-purpose it later when your needs change.
 
 ## Hardware
 The links are for reference, these links are out of date, shop for yourself, but these can be seen as  minimums. 
 
-A PC with enough storage for everything you want, VMs, data, containers.  That's not really that much storage space needed for most of us.
+A PC with enough storage for everything you want, VMs, data, containers.  These days the prices are up, storage and RAM especially, are expensive. Data storage is the only place where that's needed. 
+
+
 
 
 These links are from a point in time, they are likely to be out of date.
@@ -23,36 +26,54 @@ You can easily run multiple VMs and several containers at once.
 - Ryzen 7
 - 32GB RAM
 - 1TB onboard storage
-- Room for another SSD to add 1 or even 2 TB more storage
+- Room for another SSD to add more storage
 
+## Software
 
 ### Platform
-[Proxmox Virtual Environment](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview) ,a free hypervisor and containers platform. There is good documentation, that will help you with the installation. 
+[Proxmox Virtual Environment](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview), a free hypervisor and containers platform. There is good documentation for the installation.  You don't need to be all that technical, but instalaltion of an operating system with built in tools is what you are doing, so have some idea of how you expect to use this when you start, it will help when you have decisions to make.
 
-There is a rich community, someone started creating [Helper Scripts](https://community-scripts.github.io/ProxmoxVE/scripts) These will make it really easy to install many different VMs or containers.
+There is a rich community, someone started creating [Helper Scripts](https://community-scripts.org/) These will make it really easy to install many different VMs or containers.
 
-### Guests
-- Full development environment in a VM
+### Workloads
 
-Ubuntu or Debian are great options, you don't get the GUI from the helper scripts, but you can build your own VM using an ISO.
+The real quesiton you should have thought about a bit is, what you want to do.  Not how, but what problem you want to solve, or what new things do you want to learn.
+
+There are so many things you can do.  Proxmox offers a few fundamental options.
+
+- Virtual Machines - a full operating system, that is persistent and you can install any software in that works on the operating system you start with.  Linux is the most common, mostly because you don't need a license for the OS, or almost any software you want to run on it.
+- Containers - share the core of the operating system, but let you install things in a "fenced off" section of your computer, and remove them without leaving remnants behind.
+
+There are so many options.
+
+- Full development environment in a Virtual Machine
+
+Ubuntu or Debian are great options, that you can get from the Helper Scripts above, but you can build your own VM using an ISO that you donwnload if you want that, or just want the experience installing an operating system a few times without quite as much work to start over.
 
 
-- Containers that you might find interesting
-  - [Plex](https://www.plex.tv/), A media server, not fully free or open source, but has features like remote access
-  - [Jellyfin](https://community-scripts.github.io/ProxmoxVE/scripts?id=jellyfin) is a different media server, but remove access is not so simple, see notes below about tailscale
-  - [Piehole](https://community-scripts.github.io/ProxmoxVE/scripts?id=pihole) a network level (whole home) ad blocker
-  - [MySQL](https://community-scripts.github.io/ProxmoxVE/scripts?id=mysql) A very full featured database
-  - [Grafana](https://community-scripts.github.io/ProxmoxVE/scripts?id=grafana) Data visualization
-  - [Ubuntu Server 24.10](https://community-scripts.github.io/ProxmoxVE/scripts?id=ubuntu2410-vm)
+  - Containers that you might find interesting
+    - [Jellyfin](https://community-scripts.github.io/ProxmoxVE/scripts?id=jellyfin) a media server, remove access is not so simple, see notes below about tailscale
+    - [Piehole](https://community-scripts.github.io/ProxmoxVE/scripts?id=pihole) a network level (whole home) ad blocker
+    - [MySQL](https://community-scripts.github.io/ProxmoxVE/scripts?id=mysql) A very full featured database
+    - [Grafana](https://community-scripts.github.io/ProxmoxVE/scripts?id=grafana) Data visualization
+    - [Ubuntu Server 24.10](https://community-scripts.github.io/ProxmoxVE/scripts?id=ubuntu2410-vm) Yes, a "full OS" as a container
 
 
 
-In my seemingly never ending moving of home server things around, it looks like I've gotten what I was looking for.  I wanted to have my home server workloads on the one lowest powered system I have. It's an N100 with 16GB of RAM, a 512GB onboard NVME and a 2TB USB attached SSD.
 
-I have Home Assistant in a VM, and containers running  Plex, audiobookshelf, pihole and a Ubuntu server VM that has the 2TB storage device dedicated to it, to use as shared storage between containers/VMs on the machine, but also other comptuers in the house. The utilization is nice and low.  T
+## My setup
+
+I have Home Assistant in a VM, and containers running  Jellyfin, Audiobookshelf, pihole and others, to use as shared storage between containers/VMs on the machine, but also other comptuers in the house. The utilization is nice and low.  T
 Proxmox does make it easier to set all this up, except for adding that disk and the USB pass through for the Zigbee dongle. 
 
-***USB Passthrough of Zigbee dongle***
+### Home Assistant
+
+  Home Assistant is a great way to bring all of the various smart lights etc. into one interface.  Beacause it's so good you can spend a ***lot*** of time adding buttons to dashboards, creating new automaitons etc.
+
+
+To use a USB device inside of one of the Virtual Machines or containers, you need to make the VM or container think that it's local to it.  For my Home Assitant instance, I have a Zigbee dongle. Zigbee is a wireless protocol, much like WiFi, but it's local to my house only, cannot be sent over the internet. That means that interactions between zigbee devices are fast and nobody gets any data out of it about me.
+
+####  USB Passthrough of Zigbee dongle
 To add a USB Device, first select USB Device from the Add menu. 
 
 ![alt text](images/image-3.png)
@@ -67,7 +88,10 @@ The end result looks like this, with multiple USB devices passed through.
 ![alt text](images/image-6.png)
 
 
-***Adding USB storage***
+You can add storage in a very similar way 
+
+
+***Adding USB storage***  
 
 [This video is not bad](https://www.youtube.com/watch?v=tKD-dgSKBxU)
 
@@ -75,12 +99,33 @@ The end result looks like this, with multiple USB devices passed through.
 
 It's similar to the USB passthrough for the Zigbee stick above.
 
-
 When you have passed the USB disk through, you can mount it, using the UUID, then you can NFS export directories on the disk.
 
-***ZFS volumes***
 
-You can both pass a ZFS volume through to a guest, known as Bind Mounts and make it a network share concurrently. More info to come here.
+
+
+### ZFS volumes
+
+
+You can both pass a ZFS volume through to a guest (VM or container), known as Bind Mounts and make it a network share concurrently. 
+
+By passing the bind mount through to both Jellyfin and Metube you can have the output from Metube automatically put in a directory that is in the Jellyfin library for Videos. 
+
+  In the Metube LXC you go to /opt/metube and edit .env, changing both download and temp variables to be in the directory of my choice. I have a directory called "new", so I can later go in and move files to one of the subdirectories I have for different bands. 
+
+  Here's what mine looks like now.
+
+  ```root@metube:/opt/metube# cat .env
+# Storage & Directories
+#DOWNLOAD_DIR=/opt/metube_downloads
+DOWNLOAD_DIR=/data/plex/MusicVideos/new
+AUDIO_DOWNLOAD_DIR=/opt/metube_downloads/music
+STATE_DIR=/opt/metube_downloads/.metube
+# TEMP_DIR=/opt/metube_downloads
+TEMP_DIR=/data/plex/MusicVideos/new
+``` 
+
+
 
 
 
@@ -106,7 +151,7 @@ This [Zigbee pass through plug](https://www.amazon.com/THIRDREALITY-Real-time-Mo
 
 This **System Diagram** shows the pieces all talking to some shared storage.  Each Container and Virtual Machine are on the home network, this makes it easy to use via browser. 
 
-I have changed the containers over time, adding some to explore, removing them, or something that they replaced.  For example, I'm migrating from Plex to Jellyfin, I have both installed now, they use the same storage, so they have the same music library, that's what makes the NFS server really useful.
+I have changed the containers over time, and will continue to adding some to explore, removing them, or something that they replaced.  For example, I'm migrating from Plex to Jellyfin, I have both installed now, they use the same storage, so they have the same music library, that's what makes the NFS server really useful.
 
 ![Workoad screenshot](images/PVE-Dashboard.png)
 

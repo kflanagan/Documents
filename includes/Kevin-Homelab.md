@@ -1,37 +1,41 @@
-# Building a homelab
+# Building, then updating a Homelab
 Updated 16-Dec-2026
-
 
 In a homelab you can have a starter place where you can learn some things, and re-purpose it later when your needs change.
 
 ## Hardware
-The links are for reference, these links are out of date, shop for yourself, but these can be seen as  minimums. 
 
 A PC with enough storage for everything you want, VMs, data, containers.  These days the prices are up, storage and RAM especially, are expensive. Data storage is the only place where that's needed. 
 
 
 
+Any cost info I added here would be out of date by the time I hit save, so I've just given approximates, and what I paid when I bought mine.
 
-These links are from a point in time, they are likely to be out of date.
-
-### The least expensive [$139](https://www.amazon.com/dp/B0F13Q2SLL?th=1)
+1.  The least expensive now is over $300 was $139 a year and a half ago
 I would expect to run one VM, and a couple of containers at once. 
-- N150 
-- 16GB RAM  
-- 256GB onboard storage 
-
-
-### Mid-range cost [$327](https://www.amazon.com/GMKtec-ryzen-mini-pc-computers/dp/B0CD7Y4C5Y?th=1)
+    - N150 CPU
+    - 16GB RAM  
+    - 256GB onboard storage 
+1.  Mid-range is now over $500, was $327 a year and a half ago
 You can easily run multiple VMs and several containers at once.
-- Ryzen 7
-- 32GB RAM
-- 1TB onboard storage
-- Room for another SSD to add more storage
+    - Ryzen 7 CPU
+    - 32GB RAM
+    - 1TB onboard storage
+    - Room for another SSD to add more storage
+
+If you want resilience built in to your configuration, so if one of your home servers fails the work continues automatically on the other server. I would use 2 of the same size computers and add independent storage, a NAS that you can get for about $200 on sale (without disks to put in it)  Check the specs to be sure that it supports NFS, iSCSI may be even better.  This lets you have your workloads move between your two servers.
+
+- Network Attached Storage (NAS)
+  - 2 drive bays
+  - Support RAID to make the disks a redundant pair
+  - 2 drives, of the same size, ideally same vendor and model
+
+
 
 ## Software
 
-### Platform
-[Proxmox Virtual Environment](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview), a free hypervisor and containers platform. There is good documentation for the installation.  You don't need to be all that technical, but instalaltion of an operating system with built in tools is what you are doing, so have some idea of how you expect to use this when you start, it will help when you have decisions to make.
+### Platform (operating system and management tools)
+While there are several options, [Proxmox Virtual Environment](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview), is a great place to start, and perhaps stay with for the long term. It is a free hypervisor and containers platform. There is good documentation for the installation.  You don't need to be all that technical, but instalaltion of an operating system with built in tools is what you are doing, so have some idea of how you expect to use this when you start, it will help when you have decisions to make.
 
 There is a rich community, someone started creating [Helper Scripts](https://community-scripts.org/) These will make it really easy to install many different VMs or containers.
 

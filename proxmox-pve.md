@@ -1,5 +1,5 @@
 # Proxmox Configuration Documentation
-> Generated on Sun Dec 20 08:14:40 PM EST 2026
+> Generated on Sun Dec 20 08:30:39 PM EST 2026
 
 ## Virtual Machines
 
@@ -14,8 +14,8 @@
 http://pihole:80/admin
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -39,17 +39,34 @@ http://pihole:80/admin
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,create=file</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 512MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-101-disk-1 |
-| Disk Size (rootfs) | size=5G |
-| Disk Free percentage (rootfs) | 39.9 percent |
-| Startup | order=6 |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:14:48 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-101-disk-1</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=5G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">39.9 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=6</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:30:47 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.248/24`
@@ -63,8 +80,8 @@ http://pihole:80/admin
 http://excalidraw:3000
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -103,17 +120,43 @@ http://excalidraw:3000
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,create=file</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 3072MB |
-| Swap | 768MB |
-| Disk (rootfs) | local-lvm:vm-102-disk-1 |
-| Disk Size (rootfs) | size=10G |
-| Disk Free percentage (rootfs) | 37.2 percent |
-| Startup | order=5 |
-| Privilege Mode | Privileged |
-| Uptime |  20:14:56 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">3072MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">768MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-102-disk-1</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=10G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">37.2 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=5</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:30:53 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.74/24`
@@ -128,8 +171,8 @@ http://excalidraw:3000
 http://audiobookshelf:13378
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -167,17 +210,43 @@ http://audiobookshelf:13378
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,create=file</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-103-disk-1 |
-| Disk Size (rootfs) | size=4G |
-| Disk Free percentage (rootfs) | 42.8 percent |
-| Startup | order=4,up=20 |
-| Privilege Mode | Privileged |
-| Uptime |  20:15:04 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-103-disk-1</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">42.8 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=4,up=20</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:00 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.180/24`
@@ -192,8 +261,8 @@ http://audiobookshelf:13378
 http://jellyfin:8096
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -231,17 +300,43 @@ http://jellyfin:8096
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,create=file</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-104-disk-0 |
-| Disk Size (rootfs) | size=8G |
-| Disk Free percentage (rootfs) | 41.8 percent |
-| Startup | order=3,up=30 |
-| Privilege Mode | Privileged |
-| Uptime |  20:15:12 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-104-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">41.8 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=3,up=30</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:07 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.203/24`
@@ -256,8 +351,8 @@ http://jellyfin:8096
 http://stirling-pdf:8080
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -295,17 +390,43 @@ http://stirling-pdf:8080
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/serial/by-id</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyUSB1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/ttyACM1</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri/renderD128</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/fb0</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=file</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/dri</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,optional,create=dir</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>lxc.mount.entry</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">LXC Bind Entry</td><td style="overflow-wrap: anywhere; vertical-align: top;">/dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">dev/net/tun</td><td style="overflow-wrap: anywhere; vertical-align: top;">fstype=none, bind,create=file</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-106-disk-0 |
-| Disk Size (rootfs) | size=12G |
-| Disk Free percentage (rootfs) | 49.6 percent |
-| Startup |  |
-| Privilege Mode | Privileged |
-| Uptime |  20:15:20 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-106-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=12G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">49.6 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:13 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.186/24`
@@ -320,8 +441,8 @@ http://stirling-pdf:8080
 http://qbittorrent:8090
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -344,17 +465,34 @@ http://qbittorrent:8090
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-109-disk-0 |
-| Disk Size (rootfs) | size=8G |
-| Disk Free percentage (rootfs) | 10.9 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:15:28 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-109-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">10.9 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:20 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.45/24`
@@ -368,8 +506,8 @@ http://qbittorrent:8090
 http://espconnect:443
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -392,16 +530,22 @@ http://espconnect:443
 </table>
 
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 512MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-111-disk-0 |
-| Disk Size (rootfs) | size=4G |
-| Disk Free percentage (rootfs) | 20.1 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:15:36 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-111-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">20.1 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:26 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.34/24`
@@ -415,8 +559,8 @@ http://espconnect:443
 http://metube:8081
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -439,17 +583,34 @@ http://metube:8081
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-112-disk-0 |
-| Disk Size (rootfs) | size=10G |
-| Disk Free percentage (rootfs) | 34.4 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:15:44 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-112-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=10G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">34.4 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:33 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.247/24`
@@ -460,8 +621,8 @@ http://metube:8081
 `status: running`
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -485,17 +646,34 @@ http://metube:8081
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 1024MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-113-disk-0 |
-| Disk Size (rootfs) | size=8G |
-| Disk Free percentage (rootfs) | 16.1 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:15:52 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">1024MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-113-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">16.1 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:39 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.90/24`
@@ -509,8 +687,8 @@ http://metube:8081
 http://semaphore:3000
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -534,17 +712,34 @@ http://semaphore:3000
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-114-disk-0 |
-| Disk Size (rootfs) | size=4G |
-| Disk Free percentage (rootfs) | 45.2 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:16:00 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-114-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">45.2 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:46 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.11/24`
@@ -558,8 +753,8 @@ http://semaphore:3000
 http://n8n:5678
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -583,17 +778,34 @@ http://n8n:5678
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 2048MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-115-disk-0 |
-| Disk Size (rootfs) | size=20G |
-| Disk Free percentage (rootfs) | 23.9 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:16:07 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">2048MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-115-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=20G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">23.9 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:53 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.241/24`
@@ -607,8 +819,8 @@ http://n8n:5678
 http://convertx:3000
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -632,17 +844,34 @@ http://convertx:3000
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 4096MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-116-disk-0 |
-| Disk Size (rootfs) | size=20G |
-| Disk Free percentage (rootfs) | 29.7 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:16:15 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">4096MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-116-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=20G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">29.7 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:31:59 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.18/24`
@@ -653,8 +882,8 @@ http://convertx:3000
 `status: running`
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -678,17 +907,34 @@ http://convertx:3000
 </tbody>
 </table>
 
+### Bind Mounts:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 17%;"><col style="width: 16%;"><col style="width: 21%;"><col style="width: 21%;"><col style="width: 25%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Mount</th><th style="text-align: left;">Type</th><th style="text-align: left;">Source</th><th style="text-align: left;">Target</th><th style="text-align: left;">Properties</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>mp0</strong></td><td style="overflow-wrap: anywhere; vertical-align: top;">Bind Mount</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">/data</td><td style="overflow-wrap: anywhere; vertical-align: top;">none</td></tr>
+</tbody>
+</table>
+
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 512MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-117-disk-0 |
-| Disk Size (rootfs) | size=4G |
-| Disk Free percentage (rootfs) | 15.2 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:16:22 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-117-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">15.2 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:32:06 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.117/24`
@@ -702,8 +948,8 @@ http://convertx:3000
 http://homebridge:8581
 
 ### Configuration:
-<table style="width: 100%; max-width: 94ch; table-layout: fixed; border-collapse: collapse;">
-<colgroup><col style="width: 30ch;"><col></colgroup>
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
 </thead>
@@ -726,40 +972,47 @@ http://homebridge:8581
 </table>
 
 ### Resources:
-| Resource | Value |
-| --- | --- |
-| Memory | 1024MB |
-| Swap | 512MB |
-| Disk (rootfs) | local-lvm:vm-119-disk-0 |
-| Disk Size (rootfs) | size=4G |
-| Disk Free percentage (rootfs) | 42.5 percent |
-| Startup |  |
-| Privilege Mode | Unprivileged |
-| Uptime |  20:16:29 up 1 day |
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">1024MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-119-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">42.5 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:32:12 up 1 day</td></tr>
+</tbody>
+</table>
 
 ### IP Addresses:
 - `192.168.1.126/24`
 
 ## Host Disk Space Summary
 
-<table style="width: 100%; max-width: 94ch; border-collapse: collapse;">
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 22%;"><col style="width: 8%;"><col style="width: 8%;"><col style="width: 10%;"><col style="width: 6%;"><col style="width: 46%;"></colgroup>
 <thead>
 <tr><th style="text-align: left;">Filesystem</th><th style="text-align: right;">Size</th><th style="text-align: right;">Used</th><th style="text-align: right;">Available</th><th style="text-align: right;">Use</th><th style="text-align: left;">Mounted on</th></tr>
 </thead>
 <tbody>
-<tr><td>udev</td><td style="text-align: right;">16G</td><td style="text-align: right;">0</td><td style="text-align: right;">16G</td><td style="text-align: right;">0%</td><td>/dev</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">3.1G</td><td style="text-align: right;">3.2M</td><td style="text-align: right;">3.1G</td><td style="text-align: right;">1%</td><td>/run</td></tr>
-<tr><td>/dev/mapper/pve-root</td><td style="text-align: right;">94G</td><td style="text-align: right;">24G</td><td style="text-align: right;">66G</td><td style="text-align: right;">27%</td><td>/</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">16G</td><td style="text-align: right;">72M</td><td style="text-align: right;">16G</td><td style="text-align: right;">1%</td><td>/dev/shm</td></tr>
-<tr><td>efivarfs</td><td style="text-align: right;">128K</td><td style="text-align: right;">46K</td><td style="text-align: right;">78K</td><td style="text-align: right;">37%</td><td>/sys/firmware/efi/efivars</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">5.0M</td><td style="text-align: right;">0</td><td style="text-align: right;">5.0M</td><td style="text-align: right;">0%</td><td>/run/lock</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">1.0M</td><td style="text-align: right;">0</td><td style="text-align: right;">1.0M</td><td style="text-align: right;">0%</td><td>/run/credentials/systemd-journald.service</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">16G</td><td style="text-align: right;">0</td><td style="text-align: right;">16G</td><td style="text-align: right;">0%</td><td>/tmp</td></tr>
-<tr><td>/dev/sda2</td><td style="text-align: right;">1022M</td><td style="text-align: right;">9.1M</td><td style="text-align: right;">1013M</td><td style="text-align: right;">1%</td><td>/boot/efi</td></tr>
-<tr><td>data</td><td style="text-align: right;">1.9T</td><td style="text-align: right;">900G</td><td style="text-align: right;">946G</td><td style="text-align: right;">49%</td><td>/data</td></tr>
-<tr><td>/dev/fuse</td><td style="text-align: right;">128M</td><td style="text-align: right;">60K</td><td style="text-align: right;">128M</td><td style="text-align: right;">1%</td><td>/etc/pve</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">1.0M</td><td style="text-align: right;">0</td><td style="text-align: right;">1.0M</td><td style="text-align: right;">0%</td><td>/run/credentials/getty@tty1.service</td></tr>
-<tr><td>tmpfs</td><td style="text-align: right;">3.1G</td><td style="text-align: right;">4.0K</td><td style="text-align: right;">3.1G</td><td style="text-align: right;">1%</td><td>/run/user/0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">udev</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/dev</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">3.2M</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/run</td></tr>
+<tr><td style="overflow-wrap: anywhere;">/dev/mapper/pve-root</td><td style="text-align: right; overflow-wrap: anywhere;">94G</td><td style="text-align: right; overflow-wrap: anywhere;">24G</td><td style="text-align: right; overflow-wrap: anywhere;">66G</td><td style="text-align: right; overflow-wrap: anywhere;">27%</td><td style="overflow-wrap: anywhere;">/</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">72M</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/dev/shm</td></tr>
+<tr><td style="overflow-wrap: anywhere;">efivarfs</td><td style="text-align: right; overflow-wrap: anywhere;">128K</td><td style="text-align: right; overflow-wrap: anywhere;">46K</td><td style="text-align: right; overflow-wrap: anywhere;">78K</td><td style="text-align: right; overflow-wrap: anywhere;">37%</td><td style="overflow-wrap: anywhere;">/sys/firmware/efi/efivars</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">5.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">5.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/run/lock</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/run/credentials/systemd-journald.service</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/tmp</td></tr>
+<tr><td style="overflow-wrap: anywhere;">/dev/sda2</td><td style="text-align: right; overflow-wrap: anywhere;">1022M</td><td style="text-align: right; overflow-wrap: anywhere;">9.1M</td><td style="text-align: right; overflow-wrap: anywhere;">1013M</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/boot/efi</td></tr>
+<tr><td style="overflow-wrap: anywhere;">data</td><td style="text-align: right; overflow-wrap: anywhere;">1.9T</td><td style="text-align: right; overflow-wrap: anywhere;">900G</td><td style="text-align: right; overflow-wrap: anywhere;">946G</td><td style="text-align: right; overflow-wrap: anywhere;">49%</td><td style="overflow-wrap: anywhere;">/data</td></tr>
+<tr><td style="overflow-wrap: anywhere;">/dev/fuse</td><td style="text-align: right; overflow-wrap: anywhere;">128M</td><td style="text-align: right; overflow-wrap: anywhere;">60K</td><td style="text-align: right; overflow-wrap: anywhere;">128M</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/etc/pve</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/run/credentials/getty@tty1.service</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">4.0K</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/run/user/0</td></tr>
 </tbody>
 </table>
 

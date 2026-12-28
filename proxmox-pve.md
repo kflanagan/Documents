@@ -1,5 +1,5 @@
 # Proxmox Configuration Documentation
-> Generated on Mon Dec 28 01:51:18 PM EST 2026
+> Generated on Mon Dec 28 01:58:33 PM EST 2026
 
 ## Virtual Machines
 
@@ -48,10 +48,10 @@
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-100-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=2G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">68.6 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=2</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:51:26 up 2 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:58:41 up 2 days</td></tr>
 </tbody>
 </table>
 
@@ -116,10 +116,10 @@ http://pihole:80/admin
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-101-disk-1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=5G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">40.1 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:51:33 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:58:48 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -207,10 +207,10 @@ http://excalidraw:3000
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-102-disk-1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=10G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">37.4 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=5</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:51:40 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:58:55 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -298,10 +298,10 @@ http://audiobookshelf:13378
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-103-disk-1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">45.0 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=4,up=20</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:51:47 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:02 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -389,10 +389,10 @@ http://jellyfin:8096
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-104-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">42.5 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=3,up=30</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:51:55 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:10 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -442,10 +442,10 @@ http://jellyfin:8096
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-105-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=2G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">47.9 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:52:02 up 1 day</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:17 up 1 day</td></tr>
 </tbody>
 </table>
 
@@ -532,10 +532,10 @@ http://stirling-pdf:8080
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-106-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=12G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">50.1 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:52:09 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:24 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -599,10 +599,10 @@ http://qbittorrent:8090
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-109-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">10.9 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:52:16 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:31 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -653,10 +653,10 @@ http://espconnect:443
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-111-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">20.0 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:52:23 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:38 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -719,10 +719,10 @@ http://metube:8081
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-112-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=10G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">34.5 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:52:30 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:59:45 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -783,7 +783,7 @@ http://metube:8081
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-113-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">16.1 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">No</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">no</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"></td></tr>
@@ -850,7 +850,7 @@ http://semaphore:3000
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-114-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">45.3 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">No</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">no</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"></td></tr>
@@ -917,10 +917,10 @@ http://n8n:5678
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-115-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=20G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">24.0 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:52:51 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:00:06 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -984,7 +984,7 @@ http://convertx:3000
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-116-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=20G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">29.7 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">No</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">no</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"></td></tr>
@@ -1038,10 +1038,10 @@ http://homebridge:8581
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-119-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">47.3 percent</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Start on Boot</td><td style="overflow-wrap: anywhere;">Yes</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Start on boot</td><td style="overflow-wrap: anywhere;">yes</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 13:53:05 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:00:20 up 6 days</td></tr>
 </tbody>
 </table>
 

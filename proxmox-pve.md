@@ -1,5 +1,5 @@
 # Proxmox Configuration Documentation
-> Generated on Mon Dec 28 02:54:29 PM EST 2026
+> Generated on Fri Jan  1 08:13:56 PM EST 2027
 
 ## Virtual Machines
 
@@ -50,7 +50,7 @@
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">68.6 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=2</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:54:36 up 2 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:04 up 7 days</td></tr>
 </tbody>
 </table>
 
@@ -114,10 +114,10 @@ http://pihole:80/admin
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-101-disk-1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=5G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">40.1 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">39.6 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:54:43 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:11 up 1 day</td></tr>
 </tbody>
 </table>
 
@@ -204,10 +204,10 @@ http://excalidraw:3000
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">768MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-102-disk-1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=10G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">37.4 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">37.5 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=5</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:54:49 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:19 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -294,10 +294,10 @@ http://audiobookshelf:13378
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-103-disk-1</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">45.0 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">45.2 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=4,up=20</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:54:56 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:26 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -384,10 +384,10 @@ http://jellyfin:8096
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-104-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">42.5 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">43.2 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;">order=3,up=30</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:02 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:32 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -439,7 +439,7 @@ http://jellyfin:8096
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">47.9 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:09 up 1 day</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:39 up 6 days</td></tr>
 </tbody>
 </table>
 
@@ -525,16 +525,67 @@ http://stirling-pdf:8080
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-106-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=12G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">50.1 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">50.2 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Privileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:16 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:46 up 11 days</td></tr>
 </tbody>
 </table>
 
 ### IP Addresses:
 - `192.168.1.186/24`
 - `100.80.57.104/32`
+
+## Container ID: 108
+
+### Status:
+`status: running`
+
+### Configuration:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Setting</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>arch</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">amd64</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>cores</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">2</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>description</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;"><div align='center'> <a href='https://community-scripts.org' target='_blank' rel='noopener noreferrer'> <img src='https://raw.githubusercontent.com/community-scripts/core/main/images/logo-description.png' alt='Community-Scripts' width='192' height='112' style='width:192px;height:112px;'/> </a> <h2 style='font-size: 24px; margin: 20px 0;'>Homepage LXC</h2> <p style='margin: 16px 0;'> <a href='https://community-scripts.org/donate' target='_blank' rel='noopener noreferrer'> <img src='https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-Sponsoring%20%26%20Donations-FF5E5B' alt='Sponsoring and donations' /> </a> </p> <p style='margin: 12px 0;'> <a href='https://community-scripts.org/scripts/homepage' target='_blank' rel='noopener noreferrer'> <img src='https://img.shields.io/badge/%F0%9F%93%A6-Open%20Script%20Page-00617f' alt='Open script page' /> </a> </p> <span style='margin: 0 10px;'> <i class="fa fa-github fa-fw" style="color: #f5f5f5;"></i> <a href='https://github.com/community-scripts/ProxmoxVE' target='_blank' rel='noopener noreferrer' style='text-decoration: none; color: #00617f;'>GitHub</a> </span> <span style='margin: 0 10px;'> <i class="fa fa-comments fa-fw" style="color: #f5f5f5;"></i> <a href='https://github.com/community-scripts/ProxmoxVE/discussions' target='_blank' rel='noopener noreferrer' style='text-decoration: none; color: #00617f;'>Discussions</a> </span> <span style='margin: 0 10px;'> <i class="fa fa-exclamation-circle fa-fw" style="color: #f5f5f5;"></i> <a href='https://github.com/community-scripts/ProxmoxVE/issues' target='_blank' rel='noopener noreferrer' style='text-decoration: none; color: #00617f;'>Issues</a> </span> </div></td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>features</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">nesting=1,keyctl=1</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>hostname</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">homepage</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>memory</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">4096</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>meta</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">ctime=1798846670,rtime=1798846670840,uid=274mqdbij5jyzts7wsk6</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>net0</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">name=eth0,bridge=vmbr0,hwaddr=BC:24:11:A1:01:E5,ip=dhcp,type=veth</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>Start on boot</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">yes</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>ostype</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">debian</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>rootfs</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">local-lvm:vm-108-disk-0,size=6G</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>swap</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">512</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>tags</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">community-script;dashboard</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>timezone</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">America/New_York</td></tr>
+<tr><td style="overflow-wrap: anywhere; vertical-align: top;"><strong>unprivileged</strong></td><td style="overflow-wrap: anywhere; word-break: break-word; vertical-align: top;">1</td></tr>
+</tbody>
+</table>
+
+### Resources:
+<table style="display: table; width: 100%; max-width: 94ch; table-layout: fixed; box-sizing: border-box; border-collapse: collapse;">
+<colgroup><col style="width: 32%;"><col style="width: 68%;"></colgroup>
+<thead>
+<tr><th style="text-align: left;">Resource</th><th style="text-align: left;">Value</th></tr>
+</thead>
+<tbody>
+<tr><td style="overflow-wrap: anywhere;">Memory</td><td style="overflow-wrap: anywhere;">4096MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-108-disk-0</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=6G</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">48.4 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
+<tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:53 up  1:36</td></tr>
+</tbody>
+</table>
+
+### IP Addresses:
+- `192.168.1.64/24`
 
 ## Container ID: 109
 
@@ -591,10 +642,10 @@ http://qbittorrent:8090
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-109-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=8G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">10.9 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">11.0 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:22 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:14:59 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -644,10 +695,10 @@ http://espconnect:443
 <tr><td style="overflow-wrap: anywhere;">Swap</td><td style="overflow-wrap: anywhere;">512MB</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk (rootfs)</td><td style="overflow-wrap: anywhere;">local-lvm:vm-111-disk-0</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Disk Size (rootfs)</td><td style="overflow-wrap: anywhere;">size=4G</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">20.0 percent</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">20.1 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:29 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:15:06 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -712,7 +763,7 @@ http://metube:8081
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">34.5 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:35 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:15:12 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -907,7 +958,7 @@ http://n8n:5678
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">24.0 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:55:54 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:15:32 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -1026,7 +1077,7 @@ http://homebridge:8581
 <tr><td style="overflow-wrap: anywhere;">Disk Free percentage (rootfs)</td><td style="overflow-wrap: anywhere;">47.3 percent</td></tr>
 <tr><td style="overflow-wrap: anywhere;">Startup</td><td style="overflow-wrap: anywhere;"></td></tr>
 <tr><td style="overflow-wrap: anywhere;">Privilege Mode</td><td style="overflow-wrap: anywhere;">Unprivileged</td></tr>
-<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 14:56:07 up 6 days</td></tr>
+<tr><td style="overflow-wrap: anywhere;">Uptime</td><td style="overflow-wrap: anywhere;"> 20:15:45 up 11 days</td></tr>
 </tbody>
 </table>
 
@@ -1042,15 +1093,15 @@ http://homebridge:8581
 </thead>
 <tbody>
 <tr><td style="overflow-wrap: anywhere;">udev</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/dev</td></tr>
-<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">3.2M</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/run</td></tr>
-<tr><td style="overflow-wrap: anywhere;">/dev/mapper/pve-root</td><td style="text-align: right; overflow-wrap: anywhere;">94G</td><td style="text-align: right; overflow-wrap: anywhere;">25G</td><td style="text-align: right; overflow-wrap: anywhere;">65G</td><td style="text-align: right; overflow-wrap: anywhere;">28%</td><td style="overflow-wrap: anywhere;">/</td></tr>
-<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">74M</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/dev/shm</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">3.3M</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/run</td></tr>
+<tr><td style="overflow-wrap: anywhere;">/dev/mapper/pve-root</td><td style="text-align: right; overflow-wrap: anywhere;">94G</td><td style="text-align: right; overflow-wrap: anywhere;">26G</td><td style="text-align: right; overflow-wrap: anywhere;">64G</td><td style="text-align: right; overflow-wrap: anywhere;">29%</td><td style="overflow-wrap: anywhere;">/</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">71M</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/dev/shm</td></tr>
 <tr><td style="overflow-wrap: anywhere;">efivarfs</td><td style="text-align: right; overflow-wrap: anywhere;">128K</td><td style="text-align: right; overflow-wrap: anywhere;">46K</td><td style="text-align: right; overflow-wrap: anywhere;">78K</td><td style="text-align: right; overflow-wrap: anywhere;">37%</td><td style="overflow-wrap: anywhere;">/sys/firmware/efi/efivars</td></tr>
 <tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">5.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">5.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/run/lock</td></tr>
 <tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/run/credentials/systemd-journald.service</td></tr>
-<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">88K</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/tmp</td></tr>
+<tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">84K</td><td style="text-align: right; overflow-wrap: anywhere;">16G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/tmp</td></tr>
 <tr><td style="overflow-wrap: anywhere;">/dev/sda2</td><td style="text-align: right; overflow-wrap: anywhere;">1022M</td><td style="text-align: right; overflow-wrap: anywhere;">9.1M</td><td style="text-align: right; overflow-wrap: anywhere;">1013M</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/boot/efi</td></tr>
-<tr><td style="overflow-wrap: anywhere;">data</td><td style="text-align: right; overflow-wrap: anywhere;">1.9T</td><td style="text-align: right; overflow-wrap: anywhere;">900G</td><td style="text-align: right; overflow-wrap: anywhere;">946G</td><td style="text-align: right; overflow-wrap: anywhere;">49%</td><td style="overflow-wrap: anywhere;">/data</td></tr>
+<tr><td style="overflow-wrap: anywhere;">data</td><td style="text-align: right; overflow-wrap: anywhere;">1.9T</td><td style="text-align: right; overflow-wrap: anywhere;">902G</td><td style="text-align: right; overflow-wrap: anywhere;">944G</td><td style="text-align: right; overflow-wrap: anywhere;">49%</td><td style="overflow-wrap: anywhere;">/data</td></tr>
 <tr><td style="overflow-wrap: anywhere;">/dev/fuse</td><td style="text-align: right; overflow-wrap: anywhere;">128M</td><td style="text-align: right; overflow-wrap: anywhere;">64K</td><td style="text-align: right; overflow-wrap: anywhere;">128M</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/etc/pve</td></tr>
 <tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0</td><td style="text-align: right; overflow-wrap: anywhere;">1.0M</td><td style="text-align: right; overflow-wrap: anywhere;">0%</td><td style="overflow-wrap: anywhere;">/run/credentials/getty@tty1.service</td></tr>
 <tr><td style="overflow-wrap: anywhere;">tmpfs</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">4.0K</td><td style="text-align: right; overflow-wrap: anywhere;">3.1G</td><td style="text-align: right; overflow-wrap: anywhere;">1%</td><td style="overflow-wrap: anywhere;">/run/user/0</td></tr>
